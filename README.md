@@ -15,7 +15,8 @@ I work on robot control and robot learning, and I compare learned policies with 
 
 | Project | Main result | |
 |---|---|---|
-| [Quadruped on its hind legs](https://github.com/chorched/robot-learning-portfolio/tree/main/projects/quadruped-hind-legs) | Survived 1030 of 1036 pushes of 1-2 m/s (best of two training seeds) | Simulation |
+| [Fixed-rate control loop for a legged robot](https://github.com/chorched/robotics-control-portfolio/tree/main/projects/legged-control-loop) | C++ and ROS 2: convex MPC at 50 Hz, whole-body control at 500 Hz; 12 of 640,000 control cycles missed on a desktop PC | Simulation, code |
+| [Quadruped on its hind legs](https://github.com/chorched/robot-learning-portfolio/tree/main/projects/quadruped-hind-legs) | Survived 1030 of 1036 pushes of 1-2 m/s (best of two training seeds) | Simulation, code |
 | [Closed-loop dough twisting](https://github.com/chorched/dough-manipulation-sim) | 58 of 64 random pieces twisted correctly with depth-camera feedback, against 35 for a tuned fixed program (idealised grip) | Simulation, code |
 | [Real-time execution of a VLA policy](https://github.com/chorched/robot-learning-portfolio/tree/main/projects/vla-realtime) | Success from 0/24 to 15/24 after fixing how late actions are dropped | Simulation, code |
 | [Inverted pendulum](https://github.com/chorched/robotics-control-portfolio/tree/main/coursework/inverted-pendulum-hardware) | MPC tracks with 24-26% lower RMSE than LQR and LQI | **Real hardware**, course project |
