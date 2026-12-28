@@ -7,9 +7,9 @@ I work on robot control and robot learning, and I compare learned policies with 
 - **On hardware:** LQR, LQI and constrained MPC on a cart-pendulum at TU Delft, and embedded C++ force control on a haptic glove during an internship (that code is not public).
 - **In simulation:** legged locomotion, deformable-object manipulation and real-time execution of vision-language-action (VLA) policies.
 
-<a href="https://github.com/chorched/robot-learning-portfolio"><img src="https://raw.githubusercontent.com/chorched/robot-learning-portfolio/main/media/banner.gif" width="100%" alt="Two simulation clips: a quadruped on its hind legs is pushed and stays up, and a machine twists two dough strands into a rope"></a>
+<a href="https://github.com/chorched/robot-learning-portfolio"><img src="https://raw.githubusercontent.com/chorched/robot-learning-portfolio/main/media/banner_v2.gif" width="100%" alt="Three simulation clips: a quadruped dropped on its back rolls over and stands on two legs, a quadruped pushed sideways at 1.5 m/s stays up, and two controllers twist the same piece of dough, one to 2.31 turns and one to 2.80, target 2.8"></a>
 
-<sub>Simulation.</sub>
+<sub>Simulation. Hind-leg walking: the better of two training seeds. The dough piece was picked because one method fails on it; a tuned hand-written rule also succeeds there (2.79 turns).</sub>
 
 ## Projects
 
